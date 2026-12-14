@@ -1,0 +1,199 @@
+{
+  "note": "Real RapidOCR output on the sample document images, produced by make_samples.py --ocr. Lines are used as retrievable passages by voice_rag.py.",
+  "documents": [
+    {
+      "image": "library-guide.png",
+      "title": "Sunnyvale Public Library - Member Guide",
+      "engine": "rapidocr-onnxruntime",
+      "lines": [
+        {
+          "text": "Sunnyvale Public Library - Member Guide",
+          "bbox": [
+            164,
+            171,
+            2306,
+            267
+          ],
+          "confidence": 0.9981
+        },
+        {
+          "text": "The library is open from 9 in the morning until 8 in the evening.",
+          "bbox": [
+            159,
+            363,
+            2267,
+            445
+          ],
+          "confidence": 0.989
+        },
+        {
+          "text": "The library is closed all day on Monday.",
+          "bbox": [
+            159,
+            489,
+            1458,
+            578
+          ],
+          "confidence": 0.9762
+        },
+        {
+          "text": "Members may borrow up to six books at one time.",
+          "bbox": [
+            162,
+            624,
+            1823,
+            699
+          ],
+          "confidence": 0.9835
+        },
+        {
+          "text": "Books may be kept for three weeks before they are due.",
+          "bbox": [
+            164,
+            751,
+            2025,
+            826
+          ],
+          "confidence": 0.9953
+        },
+        {
+          "text": "The reading room has quiet desks for study and homework.",
+          "bbox": [
+            161,
+            879,
+            2130,
+            957
+          ],
+          "confidence": 0.9874
+        },
+        {
+          "text": "You can renew a book by phone or at the front desk.",
+          "bbox": [
+            162,
+            1012,
+            1883,
+            1078
+          ],
+          "confidence": 0.9649
+        },
+        {
+          "text": "Free computer use is limited to one hour per person each day.",
+          "bbox": [
+            162,
+            1134,
+            2214,
+            1212
+          ],
+          "confidence": 0.9949
+        },
+        {
+          "text": "Please return books to the blue box beside the entrance.",
+          "bbox": [
+            162,
+            1265,
+            2039,
+            1331
+          ],
+          "confidence": 0.9892
+        }
+      ]
+    },
+    {
+      "image": "market-rules.png",
+      "title": "Green Valley Farmers Market - Stallholder Rules",
+      "engine": "rapidocr-onnxruntime",
+      "lines": [
+        {
+          "text": "Green Valley Farmers Market - Stallholder Rules",
+          "bbox": [
+            162,
+            171,
+            2656,
+            263
+          ],
+          "confidence": 0.9922
+        },
+        {
+          "text": "The market is held every Saturday from 7 until 1 in the afternoon.",
+          "bbox": [
+            157,
+            363,
+            2344,
+            443
+          ],
+          "confidence": 0.9914
+        },
+        {
+          "text": "Stallholders may set up their stalls from 6 in the morning.",
+          "bbox": [
+            159,
+            491,
+            2075,
+            573
+          ],
+          "confidence": 0.9906
+        },
+        {
+          "text": "The stall fee is eight hundred yen for one day.",
+          "bbox": [
+            159,
+            622,
+            1676,
+            700
+          ],
+          "confidence": 0.9928
+        },
+        {
+          "text": "Please bring your own crates and take all rubbish home.",
+          "bbox": [
+            161,
+            751,
+            2027,
+            830
+          ],
+          "confidence": 0.9948
+        },
+        {
+          "text": "Plastic bags are not allowed at the market.",
+          "bbox": [
+            164,
+            882,
+            1576,
+            954
+          ],
+          "confidence": 0.998
+        },
+        {
+          "text": "If heavy rain falls, the market is cancelled for safety.",
+          "bbox": [
+            162,
+            1006,
+            1886,
+            1083
+          ],
+          "confidence": 0.9923
+        },
+        {
+          "text": "Fresh vegetables must be washed before they are sold.",
+          "bbox": [
+            166,
+            1137,
+            1984,
+            1204
+          ],
+          "confidence": 0.9789
+        },
+        {
+          "text": "The market office is inside the green tent near the gate.",
+          "bbox": [
+            161,
+            1263,
+            2011,
+            1335
+          ],
+          "confidence": 0.9958
+        }
+      ]
+    }
+  ]
+}
