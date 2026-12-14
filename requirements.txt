@@ -1,0 +1,16 @@
+# Typed questions (voice_rag.py, run_demo.py Part 1) need NO dependencies:
+# pure Python 3 standard library.
+#
+# The packages below are only for the speech loop and for regenerating
+# the sample images / OCR output. Versions are the ones tested in the
+# recorded demo run (docs/DEMO-RESULTS.md).
+#
+# Speech out (text-to-speech, offline):
+espeakng-loader==0.2.4
+# Speech in (speech-to-text, offline). Also needs the model folder
+# vosk-model-small-en-us-0.15 (about 40 MB), downloaded separately from
+# https://alphacephei.com/vosk/models - see README "Speech setup".
+vosk==0.3.45
+# Sample regeneration only:
+Pillow>=10.0
+rapidocr-onnxruntime==1.4.4
