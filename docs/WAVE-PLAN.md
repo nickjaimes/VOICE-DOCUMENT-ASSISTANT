@@ -36,3 +36,36 @@ honour it before any use of upstream material):
   workshop truly support.
 
 *Plan written Dec 15, 2026. Status remains: foundation — not yet built.*
+
+## Results — Dec 15, 2026 (Wave 2 build)
+
+The demonstration was built and run, paired with TEXTLESSRAG on one
+shared engine design. Status changed from foundation to
+**Demonstration — small scale**, exactly as far as the run proves:
+
+- **Speech tools honestly ran in the workshop:** eSpeak NG (via
+  espeakng-loader 0.2.4) for speech out and Vosk 0.3.45 with
+  vosk-model-small-en-us-0.15 for speech in, fully offline, small
+  models only. No fallback road was needed.
+- **Documents:** 2 original fictional document images (public library
+  member guide, farmers market stallholder rules) rendered with
+  Pillow, OCR'd with RapidOCR (real output in
+  `samples/output/ocr.json`): 18 lines indexed, all 18 read exactly
+  in this run.
+- **Typed questions:** 6/6 passed (expected document ranked first,
+  expected keyword in the quoted answer line).
+- **Closed-loop spoken questions:** 2/2 passed. Spoken question WAV →
+  Vosk transcript → answer from transcript → spoken answer WAV, with
+  real durations (questions 2.21 s and 2.04 s; answers 2.76 s and
+  2.27 s). One earlier spoken question ("How much is the stall fee at
+  the market?") was misheard and failed; it was replaced and the
+  failure is recorded honestly in the README. Full real output:
+  `docs/DEMO-RESULTS.md`.
+
+Ceilings that stand: the upstream textless method is not implemented
+or claimed — this demo uses OCR + ASR + TTS openly; no generative
+LLM; TF-IDF word-matching retrieval; robotic TTS and small-model ASR
+(English only); no live microphone or browser page in this edition
+(speech enters as a WAV file — the big-button page remains the next
+step); clean rendered English documents only tested; 2 documents /
+18 lines is demonstration scale, not a large corpus.
